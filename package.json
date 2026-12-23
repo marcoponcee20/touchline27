@@ -1,0 +1,14 @@
+{
+  "name": "touchline27",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint public/js",
+    "format": "prettier --write public/js public/css public/index.html"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.0",
+    "prettier": "^3.6.2"
+  }
+}

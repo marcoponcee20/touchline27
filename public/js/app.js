@@ -1,0 +1,1 @@
+window.gameCloud={load(data){league=data?.league&&leagues[data.league]?data.league:'España · Segunda';clubs=leagues[league];s=data?.state||fresh();seq=Math.max(0,...s.players.map(p=>p.id),...s.market.map(p=>p.id));if(!s.lineup.length)s.lineup=s.players.slice(0,11).map(p=>p.id);page='Inicio';homeMenu();},menu:homeMenu,busy:()=>!!match};

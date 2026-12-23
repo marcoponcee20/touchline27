@@ -1,0 +1,7 @@
+TOUCHLINE 27 ONLINE
+1. Firebase Console: crea proyecto, activa Authentication > correo/contraseña y crea Firestore en modo producción (elige región).
+2. Abre esta carpeta en VS Code. Terminal: firebase login
+3. firebase use --add (elige tu proyecto, alias default).
+4. firebase deploy --only hosting,firestore:rules
+5. Abre la URL de Hosting, crea dos cuentas y comprueba que las partidas son independientes.
+No ejecutes firebase init: la configuración ya está incluida. El SDK se carga desde Firebase Hosting; Live Server no sirve para probar esta edición. Una carrera por cuenta; no abrir simultáneamente en dos dispositivos (último guardado prevalece). Termina el partido y espera Guardado en la nube antes de salir. No migra automáticamente partidas locales anteriores.
