@@ -15,3 +15,16 @@ Crear rama desde main, realizar cambios, abrir Pull Request, revisar CI y fusion
 
 ## Pruebas y límites
 Tests iniciales de sintaxis, recursos y configuración. No sustituyen pruebas de navegador, autenticación ni guardado. No se han migrado datos ni aplicado patrones nuevos en esta fase.
+
+## V7.0 — actualización deportiva inicial
+Incluye el mando de la actualización anterior y un modelo de forma rival, ajustes tácticos según marcador, resultados de otros clubes y fatiga según táctica. El historial añade rival, temporada y jornada sin eliminar campos previos. No cambia la ruta de Firestore ni el proyecto Hosting. Las pruebas Node no sustituyen las pruebas de navegador y mando físico. Antes de desplegar, probar con cuenta separada. No incluye todavía lesiones, sanciones ni cantera.
+
+## V8 — ampliación deportiva
+Incluye cantera, disponibilidad, sanciones por acumulación de amarillas, lesiones al finalizar encuentros, progresión anual, estadísticas individuales y cambios durante pausas. Los atributos nuevos se inicializan sin regenerar futbolistas existentes. Las lesiones no ocurren en directo. Pendientes: copas, competiciones internacionales, mercado avanzado, pruebas integrales en navegador y mando físico. Ejecutar `npm test` y probar con cuenta de prueba antes de publicar. Firebase y reglas se mantienen sin cambios.
+
+## V9
+- Mercado con ofertas personalizadas y renovaciones en Oficina.
+- Copas de ocho clubes en Competición; acceso internacional por clasificación a partir de media temporada. Simulación instantánea independiente de la liga, sin estadísticas individuales de copa.
+- Estilos adaptables para los nuevos formularios.
+- 13 pruebas unitarias/de integridad; no sustituyen pruebas de navegador, Firebase ni mando físico.
+- Conserva el proyecto Firebase y el formato de guardado; probar con cuenta de prueba antes de publicar.
